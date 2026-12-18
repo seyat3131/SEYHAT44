@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Die Hauskatze</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, system-ui, sans-serif; background: #fff; color: #111; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 24px 18px 88px; }
+    .slide { display: none; }
+    .slide.active { display: block; }
+    .tag { font-size: 12px; letter-spacing: .08em; color: #b91c1c; font-weight: 700; }
+    h1 { margin: 6px 0 4px; font-size: 32px; }
+    .sub { color: #555; font-style: italic; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .box { background: #f7f8fa; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px; }
+    .box b { display: block; margin-bottom: 6px; font-size: 15px; }
+    .bar { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(255,255,255,.96); border-top: 1px solid #e2e8f0; padding: 10px 14px; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+    button { border: 1px solid #cbd5e1; background: #fff; color: #111; padding: 10px 14px; border-radius: 10px; font-size: 15px; font-weight: 600; }
+    button.primary { background: #111; color: #fff; border-color: #111; }
+    .counter { align-self: center; font-size: 14px; color: #475569; padding: 0 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="slide active" data-say="Hallo! Heute stelle ich euch die Hauskatze vor. Ihr wissenschaftlicher Name ist Felis silvestris catus. Sie gehört zu den Säugetieren, zur Familie der Katzen und zur Ordnung der Raubtiere.">
+      <div class="tag">TIERSTECKBRIEF &amp; BIOLOGIE</div>
+      <h1>Die Hauskatze</h1>
+      <div class="sub">Wissenschaftlicher Name: Felis silvestris catus</div>
+      <div class="grid">
+        <div class="box"><b>Tierklasse</b>Säugetier</div>
+        <div class="box"><b>Familie</b>Katzen (Felidae)</div>
+        <div class="box"><b>Ordnung</b>Raubtiere</div>
+      </div>
+    </section>
+
+    <section class="slide" data-say="Kommen wir zu den äußeren Merkmalen. Eine Hauskatze ist etwa 50 Zentimeter lang und wiegt zwischen drei und sechs Kilogramm. Ihr Fell ist weich und hat sehr verschiedene Muster. Außerdem hat sie Schlitzpupillen und lange Tasthaare.">
+      <div class="tag">KÖRPERBAU &amp; AUSSEHEN</div>
+      <h1>Äußere Merkmale</h1>
+      <div class="grid">
+        <div class="box"><b>Größe</b>ca. 40–50 cm Körperlänge (ohne Schwanz)</div>
+        <div class="box"><b>Gewicht</b>3 bis 6 kg</div>
+        <div class="box"><b>Fell &amp; Farben</b>Weich, vielfältige Muster</div>
+        <div class="box"><b>Sinnesorgane</b>Schlitzpupillen, lange Tasthaare</div>
+      </div>
+    </section>
+
+    <section class="slide" data-say="Zur Lebensweise: Katzen leben weltweit in Häusern, auf Höfen und draußen. Sie sind Fleischfresser und fressen Mäuse, Vögel oder Katzenfutter. Ihre natürlichen Feinde sind Füchse, Greifvögel, Hunde und der Straßenverkehr.">
+      <div class="tag">ALLTAG &amp; VERHALTEN</div>
+      <h1>Lebensweise, Nahrung &amp; Feinde</h1>
+      <div class="grid">
+        <div class="box"><b>Lebensraum</b>Weltweit in Häusern, auf Höfen und draußen</div>
+        <div class="box"><b>Ernährung</b>Fleischfresser: Mäuse, Vögel, Katzenfutter</div>
+        <div class="box"><b>Feinde</b>Füchse, Greifvögel, Hunde, Straßenverkehr</div>
+      </div>
+    </section>
+
+    <section class="slide" data-say="Bei der Fortpflanzung bringt die Katze lebende Junge zur Welt. Die Tragzeit dauert etwa 63 Tage und es werden zwei bis sechs Kitten geboren. Am Anfang sind sie blind und taub. Die Mutter säugt sie bis zu acht Wochen lang.">
+      <div class="tag">NACHWUCHS</div>
+      <h1>Fortpflanzung &amp; Aufzucht</h1>
+      <div class="grid">
+        <div class="box"><b>Fortpflanzung</b>Lebendgebärend, Tragzeit ca. 63–65 Tage</div>
+        <div class="box"><b>Wurfgröße</b>Meist 2 bis 6 Jungtiere</div>
+        <div class="box"><b>Aufzucht</b>Kommen blind/taub zur Welt; Säugen bis ca. 8 Wochen</div>
+      </div>
+    </section>
+
+    <section class="slide" data-say="Katzen haben besondere Fähigkeiten. Ihre Nachtsicht ist sechsmal lichtempfindlicher als die von Menschen. Durch den Stellreflex landen sie beim Fall auf den Pfoten. Jedes Ohr wird von 32 Muskeln bewegt, und sie können bis zu zweieinhalb Meter hoch springen.">
+      <div class="tag">FÄHIGKEITEN</div>
+      <h1>Besondere Fähigkeiten</h1>
+      <div class="grid">
+        <div class="box"><b>Nachtsicht</b>Deutlich lichtempfindlicher als beim Menschen</div>
+        <div class="box"><b>Stellreflex</b>Dreht sich in der Luft auf die Pfoten</div>
+        <div class="box"><b>Gehör &amp; Sprung</b>32 Ohrmuskeln, bis ca. 2,5 m Sprungkraft</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bar">
+    <button id="prev">Zurück</button>
+    <span class="counter" id="count">1 / 5</span>
+    <button id="next" class="primary">Weiter</button>
+    <button id="speak">🔊 Vorlesen</button>
+    <button id="stop">⏹ Stopp</button>
+  </div>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    const count = document.getElementById('count');
+    let i = 0;
+
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    function show(idx) {
+      stopSpeech();
+      i = (idx + slides.length) % slides.length;
+      slides.forEach((s, n) => s.classList.toggle('active', n === i));
+      count.textContent = `${i + 1} / ${slides.length}`;
+    }
+
+    document.getElementById('prev').onclick = () => show(i - 1);
+    document.getElementById('next').onclick = () => show(i + 1);
+    document.getElementById('stop').onclick = stopSpeech;
+    document.getElementById('speak').onclick = () => {
+      if (!('speechSynthesis' in window)) return;
+      stopSpeech();
+      const u = new SpeechSynthesisUtterance(slides[i].dataset.say);
+      u.lang = 'de-DE';
+      u.rate = 0.98;
+      window.speechSynthesis.speak(u);
+    };
+  </script>
+</body>
+</html>
